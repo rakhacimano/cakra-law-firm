@@ -1,42 +1,76 @@
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+  /* Futuristic White Palette */
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f8f9fa;
+  /* Ultra light gray */
+  --color-text-primary: #111111;
+  --color-text-secondary: #666666;
+  --color-accent: #a0a0a0;
+  /* Liquid Silver */
+  --color-lines: #e5e5e5;
+  --color-black: #000000;
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html,
-body {
-  max-width: 100vw;
-  overflow-x: hidden;
-}
-
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  --font-serif: "Merriweather", serif;
+  /* Keeping for subtle authority mix */
+  --font-sans: "Inter", sans-serif;
 }
 
 * {
   box-sizing: border-box;
-  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
   margin: 0;
+  padding: 0;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  /* Prevent horizontal scroll */
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sans);
+  /* Switching primary headers to Sans for futuristic feel */
+  font-weight: 700;
+  margin: 0;
+  color: var(--color-black);
+  letter-spacing: -0.03em;
+  /* Tight tracking for modern look */
 }
 
 a {
-  color: inherit;
   text-decoration: none;
+  color: inherit;
+  transition: all 0.3s ease;
 }
 
-@media (prefers-color-scheme: dark) {
-  html {
-    color-scheme: dark;
-  }
+p {
+  line-height: 1.7;
+}
+
+/* Utility for smooth scroll container if needed */
+html.lenis {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+.lenis.lenis-scrolling iframe {
+  pointer-events: none;
 }

@@ -1,0 +1,111 @@
+.contactSection {
+    background-color: var(--color-bg);
+    /* Deepest Navy */
+    color: var(--color-text-primary);
+    padding: 6rem 0;
+    border-top: 1px solid var(--color-lines);
+}
+
+.contentWrapper {
+    grid-column: 2 / 12;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.subTitle {
+    display: block;
+    color: var(--color-accent);
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.875rem;
+    font-family: var(--font-sans);
+    margin-bottom: 1rem;
+}
+
+.infoBlock h2 {
+    font-size: 4rem;
+    margin-bottom: 3rem;
+    line-height: 1;
+}
+
+.address {
+    font-style: normal;
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    font-size: 1.125rem;
+}
+
+.officeName {
+    font-weight: 700;
+    color: var(--color-black);
+    margin-bottom: 0.5rem;
+}
+
+.contactLinks {
+    margin-top: 2rem;
+    font-size: 1.25rem;
+}
+
+.contactLinks a {
+    color: var(--color-accent);
+    border-bottom: 1px solid transparent;
+}
+
+.contactLinks a:hover {
+    border-bottom-color: var(--color-accent);
+}
+
+.formBlock {
+    max-width: 400px;
+    border-left: 1px solid var(--color-lines);
+    padding-left: 3rem;
+    margin-top: 2rem;
+}
+
+.inquiryText {
+    font-family: var(--font-serif);
+    font-size: 1.5rem;
+    line-height: 1.4;
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.inquirySub {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    font-style: normal;
+    color: var(--color-text-secondary);
+    display: block;
+    margin-top: 1rem;
+}
+
+.contactBtn {
+    background-color: transparent;
+    border: 1px solid var(--color-accent);
+    color: var(--color-accent);
+    padding: 1rem 2rem;
+    text-transform: uppercase;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.contactBtn:hover {
+    background-color: var(--color-accent);
+    color: #000;
+}
+
+@media (max-width: 768px) {
+    .contentWrapper {
+        flex-direction: column;
+        gap: 4rem;
+    }
+
+    .formBlock {
+        border-left: none;
+        padding-left: 0;
+        border-top: 1px solid var(--color-lines);
+        padding-top: 2rem;
+    }
+}
